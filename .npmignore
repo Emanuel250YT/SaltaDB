@@ -1,0 +1,18 @@
+# Source files
+src/
+test/
+tests/
+
+# Config files
+tsconfig.json
+.eslintrc*
+.prettierrc*
+jest.config.js
+
+# Documentation
+*.md
+!README.md
+
+# Git
+.git/
+.gitignore
